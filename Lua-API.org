@@ -1,0 +1,22 @@
+
+*** canIPlaceAnyMore
+bool canIPlaceAnyMore()
+
+Returns true if you both have pawns remaining (You start with 32 by default)
+
+*** getTileState
+int getTileState(int x, int y)
+
+Retrieves the tile state of a tile at the given x and y. Returns an int with the following possible values:
+- -1: Opponent owned
+- 0: Owned by noone or undefined
+- 1: Owned by self
+
+*** canPlaceAt
+bool canPlaceAt()
+
+*** getOwnPawnsLeft
+int getOwnPawnsLeft()
+
+***getOpponentPawnsLeft
+int getOpponentPawnsLeft()
