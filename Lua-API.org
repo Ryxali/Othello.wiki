@@ -2,7 +2,7 @@
 *** canIPlaceAnyMore
 bool canIPlaceAnyMore()
 
-Returns true if you both have pawns remaining (You start with 32 by default)
+Returns true if you both have pawns remaining (You start with 32 by default), and there is a possible move to be made. If both of these conditions aren't met, false is returned.
 
 *** getTileState
 int getTileState(int x, int y)
@@ -13,10 +13,16 @@ Retrieves the tile state of a tile at the given x and y. Returns an int with the
 - 1: Owned by self
 
 *** canPlaceAt
-bool canPlaceAt()
+bool canPlaceAt(int x, int y)
+
+Returns true if the placement of a pawn is legal for the given x & y. False otherwise.
 
 *** getOwnPawnsLeft
 int getOwnPawnsLeft()
 
+Get the number of pawns available to be placed that you own.
+
 ***getOpponentPawnsLeft
 int getOpponentPawnsLeft()
+
+Get the number of pawns available to be placed that the opponent owns.
