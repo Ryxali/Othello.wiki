@@ -12,6 +12,11 @@ Retrieves the tile state of a tile at the given x and y. Returns an int with the
 - 0: Owned by noone or undefined
 - 1: Owned by self
 
+*** GetBoardSize
+int GetBoardSize()
+
+Get the size of the board where size = width = height.
+
 *** canPlaceAt
 bool canPlaceAt(int x, int y)
 
