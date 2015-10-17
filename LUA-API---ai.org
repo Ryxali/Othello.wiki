@@ -16,3 +16,8 @@ Value representing the size of the board where size = width = height.
 usage: ai.currentBoard.placePawnOnTile(owner, x, y)
 
 places a pawn on the specified position, this counts as a move and the rules will be controlled internally. Will return false if the move was illegal, no pawn will be placed in that case.
+
+*** ai.currentBoard.isValidPlacementLocation
+usage ai.currentBoard.placePawnOnTile(owner, x, y)
+
+Checks if placing a pawn on a specific position would be a legal move.
