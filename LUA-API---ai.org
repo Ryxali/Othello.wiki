@@ -1,6 +1,9 @@
 *** ai.owner
 value representing the player id.
 
+*** ai.opponent
+value representing the opponent's id.
+
 *** ai.currentBoard
 a table representing the current board state.
 
